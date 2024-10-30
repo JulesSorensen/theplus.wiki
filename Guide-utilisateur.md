@@ -29,7 +29,8 @@ Entrez pour le champ concerné :
 - Email
 - Mot de passe
 
-Cliquez sur le boutton "Allons y"
+Cliquez sur le boutton "Allons y".
+<br/>
 Si vous êtes arrivés sur cette page par erreur, retournez sur la page d'inscription en cliquant sur le boutton "JE VEUX M'INSCRIRE".
 <br/>
 <br/>
@@ -37,4 +38,12 @@ Si pour diverses raisons vous générez une erreur, vous serez informez de cette
 <br/>
 <br/>
 <img src="https://github.com/user-attachments/assets/df9ab321-0c8b-4983-9993-3f8c4ba3982c" width="200">
-Une ou plusieur erreur
+<br/>
+<br/>
+Un ou plusieur messages d'erreurs explicites serons affichés.
+<br\>
+Lisez-les.
+<br\>
+Cliquez sur le button "Compris".
+<br\>
+L'alerte va se fermer, vous remettant sur la page ou elle a était générez.
