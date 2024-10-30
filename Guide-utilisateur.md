@@ -54,6 +54,7 @@ Vous pouvez, avec un appuie long sur votre message, le modifier ou le supprimer.
 <br/> <br/> 
 <img src="https://github.com/user-attachments/assets/269426d8-748e-471d-a613-ee440bb496c8" width="200">
 <br/> <br/> 
+### Les invitations
 La cloche se trouvant en haut à droite permet de vous avertir lorsque vous recevez une invitation pour un groupe.
 <br/>
 Cliquez dessus.
@@ -67,6 +68,16 @@ Acceptez ou refusez la ou les invitations.
 <img src="https://github.com/user-attachments/assets/18883385-30b4-4d97-be21-736134c7c905" width="200">
 <br/> <br/> 
 Sortez de cette zone en cliquant sur la croix grise.
-
-
-
+<br/> <br/> 
+### Les groupes
+Cliquez sur l'icone en haut à gauche.
+<br/>
+Un menu déroulant s'affiche.
+<br/> 
+Ce dernier vous permet de créer et de lister les groupes auquel vous appartenez.
+<br/>
+Lors de la création de groupe vous devez lui donner un nom ainsi qu'inviter d'autre utilisateurs.
+<br/>
+Lorsqu'au moins un utilsateur invité accepte l'invitation le groupe est définitivement créer et vos discussions peuvent commencer.
+<br/>
+Seul le créateur du groupe peut retirer un utilisateur du dis groupe.
