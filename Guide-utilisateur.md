@@ -75,9 +75,13 @@ Cliquez sur l'icone en haut à gauche.
 Un menu déroulant s'affiche.
 <br/> 
 Ce dernier vous permet de créer et de lister les groupes auquel vous appartenez.
+<br/> <br/> 
+<img src="https://github.com/user-attachments/assets/243181a9-2b5c-4c17-b263-dfd72e150771" width="200">
 <br/>
 Lors de la création de groupe vous devez lui donner un nom ainsi qu'inviter d'autre utilisateurs.
-<br/>
+<br/> <br/> 
+<img src="https://github.com/user-attachments/assets/2a7345e1-3046-4f5e-a917-796f7c4af307" width="200">
+<br/> <br/> 
 Lorsqu'au moins un utilsateur invité accepte l'invitation le groupe est définitivement créer et vos discussions peuvent commencer.
 <br/>
 Seul le créateur du groupe peut retirer un utilisateur du dis groupe.
