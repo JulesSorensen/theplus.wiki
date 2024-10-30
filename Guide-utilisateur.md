@@ -47,3 +47,7 @@ Lisez-les.
 Cliquez sur le button "Compris".
 <br\>
 L'alerte va se fermer, vous remettant sur la page ou elle a était générez.
+<br/>
+<br/>
+<br/>
+# Le chat
